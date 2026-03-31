@@ -1,0 +1,5 @@
+{
+  "name": "Shopee Price Calculator",
+  "description": "A simple and modern tool to calculate product selling prices for e-commerce, considering Shopee fees and profit margins in PHP.",
+  "requestFramePermissions": []
+}
